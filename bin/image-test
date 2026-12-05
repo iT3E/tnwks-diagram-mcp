@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Test the image before a push: start it as the cluster runs it (no network,
+# read-only root, uid 1000, /tmp and /dev/shm as tmpfs), list the tools, render
+# tests/fixtures/box.excalidraw, and check the SVG, the PNG and the stamp.
+set -euo pipefail
+ref="${1:?usage: bin/image-test IMAGE_REF}"
+here="$(cd "$(dirname "$0")/.." && pwd)"
+name="diagram-test-$$"
+docker run -d --rm --name "$name" --network none --read-only --user 1000:1000 \
+  --tmpfs /tmp:size=512m --shm-size=256m "$ref" >/dev/null
+trap 'docker rm -f "$name" >/dev/null 2>&1 || true' EXIT
+# The client runs in the same network namespace as the server: no network is opened.
+docker run --rm --network "container:$name" -v "$here/tests:/tests:ro" --user 1000:1000 \
+  --entrypoint node "$ref" /tests/render-check.mjs /tests/fixtures/box.excalidraw

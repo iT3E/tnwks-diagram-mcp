@@ -1,0 +1,10 @@
+# Deny everything, then allow only what the Dockerfile copies.
+**
+!package.json
+!package-lock.json
+!src/
+!kit/package.json
+!kit/package-lock.json
+!kit/entry.js
+!kit/render.cjs
+!kit/COMMIT
