@@ -1,0 +1,16 @@
+{
+  "name": "coe-diagram-toolchain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Excalidraw's own exporter in a headless browser, and the icon packs. Installed outside the repo by draw.py setup.",
+  "license": "MIT",
+  "dependencies": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "esbuild": "0.25.5",
+    "lucide-static": "1.61.0",
+    "puppeteer-core": "24.10.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "simple-icons": "16.35.0"
+  }
+}
