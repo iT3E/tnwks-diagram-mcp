@@ -3,6 +3,12 @@
 Notable changes to this repository, newest first. Each PR adds a Changie
 fragment under `.changes/unreleased/`; merging to `main` releases them.
 
+## v0.3.3 - 2026-12-28
+
+### Fixed
+
+* Dependency updates: feat(node): update lucide-static to 1.96.0 (#14)
+
 ## v0.3.2 - 2026-12-28
 
 ### Fixed
