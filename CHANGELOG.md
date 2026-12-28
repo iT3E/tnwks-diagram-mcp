@@ -3,6 +3,12 @@
 Notable changes to this repository, newest first. Each PR adds a Changie
 fragment under `.changes/unreleased/`; merging to `main` releases them.
 
+## v0.3.4 - 2026-12-28
+
+### Fixed
+
+* Dependency updates: fix(node): update @modelcontextprotocol/node to 2.1.3 (#7)
+
 ## v0.3.3 - 2026-12-28
 
 ### Fixed
