@@ -8,4 +8,13 @@
     "github>iT3E/github-workflows//renovate/default.json5#v1.20.0",
     "github>iT3E/github-workflows//renovate/node.json5#v1.20.0",
   ],
+  packageRules: [
+    {
+      // kit/ is a copy of the kit of tnwks-coe. An update here alone changes
+      // its stamp, and render then refuses each scene (README.md, "The kit").
+      description: "kit/ changes only with the kit of tnwks-coe",
+      matchFileNames: ["kit/**"],
+      enabled: false,
+    },
+  ],
 }
