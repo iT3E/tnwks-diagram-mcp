@@ -3,6 +3,16 @@
 Notable changes to this repository, newest first. Each PR adds a Changie
 fragment under `.changes/unreleased/`; merging to `main` releases them.
 
+## v0.4.0 - 2026-12-30
+
+### Changed
+
+* A change of the Dockerfile goes to the model review
+
+### Fixed
+
+* Kit: the copy in kit/ is the kit of tnwks-coe again, so render accepts its views, and Renovate leaves kit/ alone
+
 ## v0.3.5 - 2026-12-30
 
 ### Fixed
