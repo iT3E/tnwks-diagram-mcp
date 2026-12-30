@@ -3,6 +3,12 @@
 Notable changes to this repository, newest first. Each PR adds a Changie
 fragment under `.changes/unreleased/`; merging to `main` releases them.
 
+## v0.3.5 - 2026-12-30
+
+### Fixed
+
+* Dependency updates: feat(container): update node runtime to v24.24.0 (#15)
+
 ## v0.3.4 - 2026-12-28
 
 ### Fixed
